@@ -1,0 +1,27 @@
+segment_id,ruas,kabupaten,panjang_km,volume_lhr,iri,akses_fasilitas,dampak_ekonomi,biaya_perbaikan_rp,lat,lon
+R001,Jl. Merdeka (Segmen 1),Kota Sukamaju,5.5,28856,8.5,2,3,21920000000.0,-6.93357,107.5808
+R002,Jl. Ahmad Yani (Segmen 2),Kota Makmur,11.0,40904,6.2,3,3,32960000000.0,-6.82274,107.68548
+R003,Jl. Sudirman (Segmen 3),Kab. Sejahtera,3.6,37862,4.9,3,2,10560000000.0,-6.96857,107.47469
+R004,Jl. Diponegoro (Segmen 4),Kota Sukamaju,2.6,32071,8.3,4,3,10480000000.0,-6.86823,107.63415
+R005,Jl. Gatot Subroto (Segmen 1),Kota Makmur,7.7,35656,3.9,3,2,28910000000.0,-6.82557,107.7498
+R006,Jl. Hayam Wuruk (Segmen 2),Kab. Sejahtera,9.5,38358,3.8,2,3,35270000000.0,-6.98387,107.53391
+R007,Jl. Pemuda (Segmen 3),Kota Sukamaju,10.8,23339,8.1,1,2,36250000000.0,-6.89484,107.60859
+R008,Jl. Veteran (Segmen 4),Kota Makmur,13.0,27027,4.3,2,1,38700000000.0,-6.7845,107.72542
+R009,Jl. Pahlawan (Segmen 1),Kab. Sejahtera,5.5,32646,3.7,2,1,16240000000.0,-6.96577,107.48146
+R010,Jl. Kartini (Segmen 2),Kota Sukamaju,8.9,30333,3.4,5,1,27070000000.0,-6.86584,107.62584
+R011,Jl. Cendrawasih (Segmen 3),Kota Makmur,10.8,2140,16.3,5,4,30740000000.0,-6.76976,107.71168
+R012,Jl. Melati (Segmen 4),Kab. Sejahtera,11.2,6535,9.5,2,1,38870000000.0,-7.00217,107.49974
+R013,Jl. Kenanga (Segmen 1),Kota Sukamaju,12.1,11042,6.9,2,1,29810000000.0,-6.87782,107.6209
+R014,Jl. Anggrek (Segmen 2),Kota Makmur,4.4,10765,11.4,4,3,12190000000.0,-6.82488,107.71911
+R015,Jl. Mawar (Segmen 3),Kab. Sejahtera,9.6,10300,5.7,1,2,39150000000.0,-7.02795,107.49878
+R016,Jl. Mangga (Segmen 4),Kota Sukamaju,6.8,6903,8.6,4,1,20650000000.0,-6.88708,107.58033
+R017,Jl. Rambutan (Segmen 1),Kota Makmur,11.4,5174,16.9,2,4,47170000000.0,-6.83271,107.6974
+R018,Jl. Durian (Segmen 2),Kab. Sejahtera,12.9,7996,5.2,1,1,49000000000.0,-7.00576,107.46761
+R019,Jl. Salak (Segmen 3),Kota Sukamaju,7.9,2166,10.0,5,4,30750000000.0,-6.8722,107.57612
+R020,Jl. Pisang (Segmen 4),Kota Makmur,3.1,11443,7.6,2,1,11850000000.0,-6.77234,107.74745
+R021,Jl. Kelapa (Segmen 1),Kab. Sejahtera,10.4,8344,14.1,1,2,31600000000.0,-7.01606,107.51281
+R022,Jl. Cempaka (Segmen 2),Kota Sukamaju,11.0,1575,10.4,3,5,34080000000.0,-6.87697,107.5944
+R023,Jl. Teratai (Segmen 3),Kota Makmur,13.0,5769,13.4,1,4,52390000000.0,-6.77694,107.6878
+R024,Jl. Dahlia (Segmen 4),Kab. Sejahtera,3.0,7628,12.4,5,2,11610000000.0,-7.01542,107.49566
+R025,Jl. Flamboyan (Segmen 1),Kota Sukamaju,10.3,7386,9.9,2,2,32520000000.0,-6.88684,107.62857
+R026,Jl. Bougenville (Segmen 2),Kota Makmur,5.1,1564,14.0,4,5,17530000000.0,-6.82813,107.72772
